@@ -1,0 +1,55 @@
+
+.chats {
+    max-width: 700px;
+    overflow-y: auto;      
+    padding: 8rem;
+
+
+}
+.chats::-webkit-scrollbar {
+    display: none;
+}
+
+
+.chats {
+    scrollbar-width: none;
+}
+
+
+.userDiv {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 0.9rem;
+}
+
+
+.gptDiv {
+    text-align: left;
+    font-size: 0.9rem;
+}
+
+.userMessage {
+    background-color: #323232;
+    padding: 10px 20px;
+    border-radius: 14px;
+    margin-left: auto;       
+    max-width: 500px;
+    width: fit-content;
+}
+
+.gptMessage {
+    background-color: #1e1e1e;
+    padding: 10px 20px;
+    border-radius: 14px;
+    max-width: 500px;
+    width: fit-content;
+}
+
+
+.hljs {
+    border-radius: 40px !important;
+}
+
+pre {
+    white-space: pre-wrap;
+}
